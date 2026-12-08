@@ -121,4 +121,19 @@ public class Main
          }
      }
 }
- 
+10.leap year or not
+ import java.util.*;
+ class Main
+ {
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int n = sc.nextInt();
+         if(n%4==0&&n%100!=0){
+             System.out.print("n is leap year");
+         }
+         else{
+             System.out.print("n is not a leap year");
+         }
+     }
+}
+
