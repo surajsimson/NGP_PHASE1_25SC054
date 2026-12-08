@@ -1,10 +1,10 @@
-1//by using Escape Sequence
+1.//by using Escape Sequence
 class main{
     public static void main(String[] args){
         System.out.println("NGP\"CS\"BATCH");
     }
 }
-2//by using scanner
+2.//by using scanner
 import java.util.*;
 public class Main
 {
@@ -14,7 +14,7 @@ public class Main
 		System.out.println(a%10);
 	}
 }
-3import java.util.*;
+3.import java.util.*;
 public class Main
 {
 	public static void main(String[] args) {
@@ -24,7 +24,7 @@ public class Main
 	}
 }
  
-4
+4.equal or not equal
 import java.util.*;
  class Main
  {
@@ -40,7 +40,7 @@ import java.util.*;
      }
  }
 
-5//for char
+5.//for char
 import java.util.*;
 public class Main
 {
