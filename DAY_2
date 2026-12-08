@@ -23,6 +23,7 @@ public class Main
 		System.out.println(a%10);
 	}
 }
+
  
 4.equal or not equal
 import java.util.*;
