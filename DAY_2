@@ -23,6 +23,22 @@ public class Main
 		System.out.println(a%10);
 	}
 }
+ 
+
+import java.util.*;
+ class Main
+ {
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int a = sc.nextInt();
+         if(a==0){
+             System.out.println("Equal");
+         }
+         else{
+             System.out.println("Not Equal");
+         }
+     }
+ }
 
 //for char
 import java.util.*;
