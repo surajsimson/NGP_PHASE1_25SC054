@@ -1,10 +1,10 @@
-//by using Escape Sequence
+1//by using Escape Sequence
 class main{
     public static void main(String[] args){
         System.out.println("NGP\"CS\"BATCH");
     }
 }
-//by using scanner
+2//by using scanner
 import java.util.*;
 public class Main
 {
@@ -14,7 +14,7 @@ public class Main
 		System.out.println(a%10);
 	}
 }
-import java.util.*;
+3import java.util.*;
 public class Main
 {
 	public static void main(String[] args) {
@@ -24,7 +24,7 @@ public class Main
 	}
 }
  
-
+4
 import java.util.*;
  class Main
  {
@@ -40,7 +40,7 @@ import java.util.*;
      }
  }
 
-//for char
+5//for char
 import java.util.*;
 public class Main
 {
@@ -51,7 +51,7 @@ public class Main
 	}
 }
 
-greatest of two numbers:
+6.greatest of two numbers:
  import java.util.*;
  class Main
  {
@@ -68,7 +68,7 @@ greatest of two numbers:
      }
  }
 
-given n is positive,negative or zero
+7.given n is positive,negative or zero
 
  import java.util.*;
  class Main
@@ -87,3 +87,19 @@ given n is positive,negative or zero
          }
      }
  }
+8.divisible
+ import java.util.*;
+ class Main
+ {
+     public static void main(String[] args){
+         Scanner sc = new Scanner(System.in);
+         int n = sc.nextInt();
+         if(n%3==0){
+             System.out.println("DIVISIBLE BY 3");
+         }
+         else{
+             System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+n%3);
+         }
+     }
+}
+ 
