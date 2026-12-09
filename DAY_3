@@ -6,7 +6,7 @@ public class Main
 	    int h = sc.nextInt();
 	    int m = sc.nextInt();
 	    int s = sc.nextInt();
-	    if((h>=0&&h<=23)&&(m>=0&&m<=59)&&(s>=0&&s>=59)){
+	    if((h>=0&&h<=23)&&(m>=0&&m<=59)&&(s>=0&&s<=59)){
 	        System.out.println("VALID");
 	        
 	    }
