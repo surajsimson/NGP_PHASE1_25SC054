@@ -1,1 +1,175 @@
+1.import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int c = 0;
+	    while(n!=0){
+	        int d = n%10;
+	        if(d==2||d==3||d==5||d==7)
+	        c++;
+	        n = n/10;
+	        
+	    }
+	    
+	    
+	    
+	    
+	    
+	    
+		System.out.println("count of prime digits " +c);
+	}
+}
+2.prime number
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int i;
+	    int c = 0;
+	    if(n<=1)
+	    return;
+	    for(i=2;i<=n/2;i++)
+	    {
+	        if(n%i==0){ 
+	            c++;
+	        
+	        System.out.println("Not a prime Number");
+	        break;
+	        }
+	    }
+	    if(c==0)
+	    System.out.print("prime number");
+		
+	}
+}
+3.//tcs
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n1 = sc.nextInt();
+	    int n2 = sc.nextInt();
+	    int i;
+	    int j;
+	    
+	    for(j=n1;j<=n2;j++){
+	        int c = 0;
+	       
+	    for(i=2;i<=j/2;i++)
+	    {
+	        if(j%i==0){ 
+	            c++;
+	        break;
+	        }
+	    }
+	    if(c==0)
+	    System.out.print(j+" ");
+	    }
+	}
+}
+4.pattern 
+base 1->5555
+base 1->12345 
+base 1->54321
+base 1->1357
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<n-row-1;col++)
+	        System.out.print(" ");
+	        for (col=0;col<n ;col++)
+	        System.out.print("*");
+	    }
+	}
+}
+5.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<=row-1;col++)
+	        System.out.print(" ");
+	        for (col=0;col<n ;col++)
+	        System.out.print("*");
+	    }
+	}
+}
+6.import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<n-row;col++)
+	        System.out.print("*");
+	        for (col=0;col<row-1;col++)
+	        System.out.print(" ");
+	        for (col=0;col<n-row ;col++)
+	        System.out.print("*");
+	    }
+	}
+}
+	
+7.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<row;col++)
+	        System.out.print("*");
+	        for (col=0;col<=n-row-1 ;col++)
+	        System.out.print(" ");
+	        for (col=0;col<row ;col++)
+	        System.out.print("*");
+	    }
+	}
+}
+	
+8.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    for(row=0;row<n-1;row++,System.out.println())
+	    {
+	        for(col=0;col<=row;col++)
+	        System.out.print("*");
+	    }
+	     for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<n-row;col++)
+	        System.out.print("*");
+	    }
+	}
+}
+	
+
 
