@@ -12,13 +12,7 @@ public class Main
 	        n = n/10;
 	        
 	    }
-	    
-	    
-	    
-	    
-	    
-	    
-		System.out.println("count of prime digits " +c);
+	    System.out.println("count of prime digits " +c);
 	}
 }
 2.prime number
