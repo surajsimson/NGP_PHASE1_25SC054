@@ -164,6 +164,220 @@ public class Main
 	    }
 	}
 }
+9.butterfly
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<=row;col++)
+	        System.out.print("*");
+	        for(col=0;col<n-row-1;col++)
+	        System.out.print(" ");
+	        for(col=0;col<n-row-1;col++)
+	        System.out.print(" ");
+	        for(col=0;col<=row;col++)
+	        System.out.print("*");
+	    }
+	     
+	}
+}
 	
-
+10.hollow diamond
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<n-row;col++)
+	        System.out.print("*");
+	        for(col=0;col<row;col++)
+	        System.out.print(" ");
+	        for(col=0;col<row;col++)
+	        System.out.print(" ");
+	        for(col=0;col<n-row;col++)
+	        System.out.print("*");
+	    }
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<=row;col++)
+	        System.out.print("*");
+	        for(col=0;col<n-row-1;col++)
+	        System.out.print(" ");
+	        for(col=0;col<n-row-1;col++)
+	        System.out.print(" ");
+	        for(col=0;col<=row;col++)
+	        System.out.print("*");
+	    }
+	     
+	}
+}
+	
+11.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<n;col++)
+	        System.out.print(row+1);
+	        
+	    }
+	    
+	     
+	}
+}
+	
+12.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<row;col++)
+	        System.out.print(row+1);
+	        
+	    }
+	    
+	     
+	}
+}
+	
+13.import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        for(col=0;col<n-row;col++)
+	        System.out.print(col+1);
+	        
+	    }
+	    
+	     
+	}
+}
+	
+ 14.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        
+	        for(col=0;col<=row;col++,System.out.print(" "))
+	        
+	        System.out.print(col+1);
+	        
+	    }
+	    
+	     
+	}
+}
+15
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    int x = 1;
+	    
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        
+	        for(col=0;col<=row;col++)
+	        
+	        System.out.print(x++ +" ");
+	        
+	    }
+	    
+	     
+	}
+}
+16.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    int x = 1;
+	    
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        
+	        for(col=0;col<n;col++)
+	        
+	        System.out.print(x++ + " ");
+	        
+	    }
+	    
+	     
+	}
+}
+	
+17.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int row,col;
+	    int x = 1;
+	    
+	    for(row=0;row<n-1;row++,System.out.println())
+	    {
+	        
+	        for(col=0;col<=row;col++)
+	        
+	        System.out.print(row+1);
+	        
+	    }
+	    for(row=0;row<n;row++,System.out.println())
+	    {
+	        
+	        for(col=0;col<n-row;col++)
+	        
+	        System.out.print(n-row);
+	        
+	    }
+	    
+	     
+	}
+}
+	
+ 
+ 
 
