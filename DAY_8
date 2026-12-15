@@ -18,6 +18,7 @@ class Main {
                                " High: " + high +
                                " Mid: " + mid);
 
+
             if (arr[mid] == target) {
                 System.out.println("Element found at index: " + mid);
                 break;
@@ -33,5 +34,27 @@ class Main {
         if (low > high) {
             System.out.println("Element not found");
         }
+    }
+}
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]= new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        for(int i=0;i<n-1;i++){
+            int mind =i;
+        for(int j=i+1;j<n;j++){
+            if(arr[j]<arr[mind])
+            mind=j;
+        }
+        int temp = arr[i];
+        arr[i]=arr[mind];
+        arr[mind]=temp;
+        }
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
     }
 }
