@@ -39,7 +39,7 @@ public class Main{
     }
     Main(Main obj1){
         obj1.rollno = 03;
-        obj1.name = "Angel";
+        obj1.name = "varun";
     }
     void display(){
         System.out.println(rollno+" "+name);
