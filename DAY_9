@@ -1,0 +1,160 @@
+//102nd program - CREATING A DEFAULT CONSTRUCTOR :
+public class Main{
+    int rollno;
+    String name;
+    Main(){
+        System.out.println(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Main obj =new Main();
+    }
+}
+
+//103rd program - PARAMETERIZED CONSTRUCTOR :
+import java.util.*;
+public class Main{
+    int rollno;
+    String name;
+    Main(int r, String n){
+        this.rollno = r;
+        this.name = n;
+        System.out.println(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int r = obj.nextInt();
+        String n = obj.nextLine();
+        Main obj1 = new Main(r,n);
+    }
+}
+
+//104th program - COPY CONSTRUCTOR :
+import java.util.*;
+public class Main{
+    int rollno;
+    String name;
+    Main(int r, String n){
+        this.rollno = r;
+        this.name = n;
+    }
+    Main(Main obj1){
+        obj1.rollno = 03;
+        obj1.name = "Angel";
+    }
+    void display(){
+        System.out.println(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int r = obj.nextInt();
+        String n = obj.nextLine();
+        Main obj1 = new Main(r,n);
+        Main obj2 = new Main(obj1);
+        obj1.display();
+    }
+}
+
+//105th program - CALCULATE THE AREA OF A RECTANGLE USING CONSTRUCTOR :
+import java.util.*;
+public class Main{
+    float length;
+    float breadth;
+    Main(float l,float b){
+        this.length = l;
+        this.breadth = b;
+    }
+    void display(){
+        System.out.println("Area : "+(length*breadth));
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float l = obj.nextFloat();
+        float b = obj.nextFloat();
+        Main obj1 = new Main(l,b);
+        obj1.display();
+    }
+}
+
+//106th program - CALCULATE SIMPLE INTEREST :
+import java.util.*;
+public class Main{
+    float principle;
+    float rate;
+    float years;
+    float si;
+    Main(float p,float r,float n){
+        this.principle = p;
+        this.rate = r;
+        this.years = n;
+    }
+    void SICalculator(){
+        si = (principle*years*rate)/100;
+        System.out.println("Simple Interest is : "+si);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float p = obj.nextFloat();
+        float r = obj.nextFloat();
+        float n = obj.nextFloat();
+        Main obj1 = new Main(p,r,n);
+        obj1.SICalculator();
+    }
+}
+
+//107th program - CALCULATE THE SQUARE & CUBE OF THE GIVEN NUMBER USING CONSTRUCTORS :
+import java.util.*;
+public class Main{
+    float square;
+    Main(float s){
+        this.square = s;
+    }
+    
+    void SqCalculator(){
+        System.out.println("Square is : "+square*square);
+    }
+    void CbCalculator(){
+        System.out.print("Cube is : "+square*square*square);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float s = obj.nextFloat();
+        Main obj1 = new Main(s);
+        obj1.SqCalculator();
+        obj1.CbCalculator();
+    }
+}
+arguments:
+
+method with no arg & no return type
+returntype methodname(){
+//set of statements
+}
+public static void main(String[] args){
+methodname();//method calling;
+}
+
+method with  arg & no return type
+returntype methodname(){
+//set of statements
+}
+public static void main(String[] args){
+methodname(parameters);//method calling;
+}
+
+method with no arg &  return type
+returntype methodname(){
+//set of statements
+return variable;
+}
+public static void main(String[] args){
+datatype variablename = methodname();//method calling;
+}
+ method with  arg &  return type
+returntype methodname(datatype variablename){
+//set of statements
+return variable;
+}
+public static void main(String[] args){
+datatype variablename = methodname(parameters);//method calling;
+}
+
