@@ -1,1 +1,120 @@
+1.
+import java.util.*;
+class grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        system.out.println("gold");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    
+	    Father f=new Father();
+	    Grandfather g = new grandfather();
+	    g.gen1();
+	    f.gen2();
+	    f.gen1();
+	    
+	}
+}
+2.
+import java.util.*;
+class grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        system.out.println("gold");
+    }
+}
+class Son extends Father{
+    void gen31(){
+        System.out.println("Diamond");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    System.out.println("---multilevel inheritance---");
+	    System.out.print("Son properties :");
+	    son s = new son();
+	    s.gen1();
+	    s.gen2();
+	    s.gen1();
+	    System.out.println("Father properties:");
+	    Father f = new Father();
+	    f.gen2();
+	    f.gen1();
+	    System.out.println("grandFather properties:");
+	    grandFather g = new grandFather();
+	    g=gen1();
+	    
+	}
+}
+3.
+import java.util.*;
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends Father{
+    void gen31(){
+        System.out.println("Diamond");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    System.out.println("---multilevel inheritance---");
+	    System.out.print("Son properties :");
+	    son s = new son();
+	    s.gen1();
+	    s.gen2();
+	    s.gen1();
+	    System.out.println("Father properties:");
+	    Father f = new Father();
+	    f.gen2();
+	    f.gen1();
+	    System.out.println("Mother properties");
+	    Mother m = new Mother();
+	    m.gen21();
+	    m.gen2();
+	    m.gen1();
+	    System.out.println("Grndfather properties");
+	    Grandfather g = new Grandfather();
+	    g.gen1();   
+	    
+	}
+}
+Bank Account Management Using Encapsulation in Java
+Write a Java program to create a class called BankAccount using encapsulation.
 
+The class should contain the following:
+
+1. Declare two private variables:
+- accountHolder – to store the account holder's name.
+- balance – to store the account balance.
+2. Create a constructor to initialize the account holder's name and initial balance.
+
+3. Create getter methods:
+- getAccountHolder() – returns the account holder's name.
+- getBalance() – returns the current balance.
+4. Create a deposit() method:
+- If the deposit amount is greater than 0, add it to the balance.
+- Otherwise, display an invalid deposit message.
+5. Create a withdraw() method:
+- If the withdrawal amount is greater than 0 and less than or equal to the balance, deduct it from the balance.
+- Otherwise, display an insufficient balance or invalid amount message.
