@@ -82,3 +82,174 @@ calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
 5. Get the number of subjects from the user.
 6. Based on the number of subjects, call the appropriate overloaded method.
 7. Display the student details and total marks.
+
+import java.util.Scanner;
+class Student {
+    String studentName;
+    int registerNumber;
+    Student(String studentName, int registerNumber) {
+        this.studentName = studentName;
+        this.registerNumber = registerNumber;
+    }
+    int calculateTotal(int m1, int m2) {
+        return m1 + m2;
+    }
+    int calculateTotal(int m1, int m2, int m3) {
+        return m1 + m2 + m3;
+    }
+    int calculateTotal(int m1, int m2, int m3, int m4) {
+        return m1 + m2 + m3 + m4;
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Student Name: ");
+        String name = sc.nextLine();
+        System.out.print("Enter Register Number: ");
+        int regNo = sc.nextInt();
+        Student s = new Student(name, regNo);
+        System.out.print("Enter Number of Subjects (2/3/4): ");
+        int n = sc.nextInt();
+        int total = 0;
+        if (n == 2) {
+            System.out.print("Enter 2 Subject Marks: ");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            total = s.calculateTotal(m1, m2);
+        }
+        else if (n == 3) {
+            System.out.print("Enter 3 Subject Marks: ");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            total = s.calculateTotal(m1, m2, m3);
+        }
+        else if (n == 4) {
+            System.out.print("Enter 4 Subject Marks: ");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            int m4 = sc.nextInt();
+            total = s.calculateTotal(m1, m2, m3, m4);
+        }
+        else {
+            System.out.println("Invalid Number of Subjects");
+            sc.close();
+            return;
+        }
+        System.out.println("\n--- Student Details ---");
+        System.out.println("Student Name: " + s.studentName);
+        System.out.println("Register Number: " + s.registerNumber);
+        System.out.println("Total Marks: " + total);
+        sc.close();
+    }
+}  
+class Payment{
+    void pay(){
+        System.out.println("payment should be processed");
+    }
+    
+}
+class Gpay extends Payment{
+    void pay(){
+        System.out.println("pin is required");
+    }
+}
+class CreditCard extends Payment{
+    void pay(){
+        System.out.println("Number & expiry date is required");
+    }
+    
+}
+class Main{
+    public static void main (String[] args) {
+        Payment g = new Payment();
+        g.pay();
+        Gpay p = new Gpay();
+        p.pay();
+    }
+}
+A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+import java.util.Scanner;
+class Shape {
+    Shape() {
+        System.out.println("Shape Area Calculation System");
+    }
+    void calculateArea() {
+        System.out.println("Calculating Area");
+    }
+}
+class Circle extends Shape {
+    double radius;
+    Circle(double radius) {
+        this.radius = radius;
+    }
+    void calculateArea() {
+        double area = 3.14 * radius * radius;
+        System.out.println("Area of Circle: " + area);
+    }
+}
+class Rectangle extends Shape {
+    double length, breadth;
+    Rectangle(double length, double breadth) {
+        this.length = length;
+        this.breadth = breadth;
+    }
+    void calculateArea() {
+        double area = length * breadth;
+        System.out.println("Area of Rectangle: " + area);
+    }
+}
+class Triangle extends Shape {
+    double base, height;
+    Triangle(double base, double height) {
+        this.base = base;
+        this.height = height;
+    }
+    void calculateArea() {
+        double area = 0.5 * base * height;
+        System.out.println("Area of Triangle: " + area);
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Circle Radius: ");
+        double radius = sc.nextDouble();
+        System.out.print("Enter Rectangle Length: ");
+        double length = sc.nextDouble();
+        System.out.print("Enter Rectangle Breadth: ");
+        double breadth = sc.nextDouble();
+        System.out.print("Enter Triangle Base: ");
+        double base = sc.nextDouble();
+        System.out.print("Enter Triangle Height: ");
+        double height = sc.nextDouble();
+        Circle c = new Circle(radius);
+        Rectangle r = new Rectangle(length, breadth);
+        Triangle t = new Triangle(base, height);
+        System.out.println("\n--- Shape Areas ---");
+        c.calculateArea();
+        r.calculateArea();
+        t.calculateArea();
+        sc.close();
+    }
+}
+
+-
