@@ -369,4 +369,47 @@ class Main {
     }
 }
 
- 
+
+import java.util.*;
+
+class StackDemo {
+    public static void main(String[] args) {
+        Stack<Integer> st = new Stack<>();
+
+        st.push(10);
+        st.push(20);
+        st.push(30);
+        System.out.println("Push: " + st);
+
+        System.out.println("Pop: " + st.pop());
+        System.out.println("Stack: " + st);
+
+        System.out.println("Peek: " + st.peek());
+        System.out.println("Empty: " + st.empty());
+        System.out.println("Search: " + st.search(10));
+
+        st.add(40);
+        System.out.println("Add: " + st);
+
+        System.out.println("Get: " + st.get(1));
+
+        st.set(1, 100);
+        System.out.println("Set: " + st);
+
+        System.out.println("Contains: " + st.contains(100));
+
+        st.remove(1);
+        System.out.println("Remove index: " + st);
+
+        st.remove(Integer.valueOf(40));
+        System.out.println("Remove object: " + st);
+
+        System.out.println("Size: " + st.size());
+        System.out.println("First: " + st.firstElement());
+        
+        st.clear();
+        System.out.println("Clear: " + st);
+        System.out.println("IsEmpty: " + st.isEmpty());
+    }
+}
+
