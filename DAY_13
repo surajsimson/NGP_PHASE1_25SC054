@@ -4,6 +4,20 @@ HashSet<Integer> hs = new HashSet<>();
 hs.add(10);
 hs.add(20);
 hs.add(30);
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    HashSet obj = new HashSet();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(30);
+	  
+		System.out.println(obj);
+	}
+}
+
 
 2. remove()
 Removes the specified element from the HashSet.
@@ -12,12 +26,40 @@ hs.add(10);
 hs.add(20);
 hs.remove(10);
 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    HashSet obj = new HashSet();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(30);
+	    obj.remove(10);
+		System.out.println(obj);
+	}
+}
+
+
 3. contains()
 Checks whether the specified element is present in the HashSet. Returns true or false.
 HashSet<Integer> hs = new HashSet<>();
 hs.add(10);
 hs.add(20);
 hs.contains(20);
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    HashSet obj = new HashSet();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(30);
+	    obj.remove(10);
+		System.out.println(obj);
+	}
+}
 
 4. size()
 Returns the total number of elements present in the HashSet.
@@ -26,6 +68,7 @@ hs.add(10);
 hs.add(20);
 hs.add(30);
 hs.size();
+
 
 5. isEmpty()
 Checks whether the HashSet is empty. Returns true if empty, otherwise false.
@@ -87,3 +130,114 @@ hs.add(20);
 hs.add(30);
 
 Iterator<Integer> it = hs.iterator();
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    HashSet obj = new HashSet();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(80);
+	    obj.add(12);
+	    obj.add(12);
+		System.out.println(obj);
+	}
+}
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    LinkedHashSet obj = new LinkedHashSet();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(80);
+	    obj.add(12);
+	    obj.add(12);
+		System.out.println(obj);
+	}
+}
+
+full program
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    HashSet<Integer> obj = new HashSet<>();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(30);
+	    obj.remove(10);
+	    System.out.println(obj);
+		System.out.println("Contins: "+obj.contains(20));
+		System.out.println("Size: "+obj.size());
+		System.out.println(obj.isEmpty());
+		obj.clear();
+		HashSet<Integer> obj2 = new HashSet<>();
+        obj2.add(20);
+        obj2.add(30);
+        obj2.add(60);
+        System.out.println(obj.addAll(obj2));
+        
+        obj.retainAll(obj2);
+        System.out.println(obj);
+        Iterator<Integer> it = obj.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+        
+	}
+}
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    LinkedHashSet<Integer> obj = new LinkedHashSet<>();
+	    obj.add(10);
+	    obj.add(20);
+	    obj.add(30);
+	    obj.remove(10);
+	    System.out.println(obj);
+		System.out.println("Contins: "+obj.contains(20));
+		System.out.println("Size: "+obj.size());
+		System.out.println(obj.isEmpty());
+		obj.clear();
+		LinkedHashSet<Integer> obj2 = new LinkedHashSet<>();
+        obj2.add(20);
+        obj2.add(30);
+        obj2.add(60);
+        System.out.println(obj.addAll(obj2));
+        
+        obj.retainAll(obj2);
+        System.out.println(obj);
+        Iterator<Integer> it = obj.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+        
+	}
+}
+
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    ArrayList<Integer> a = new ArrayList<>();
+	    for(int i=0;i<n;i++)
+	        a.add(sc.nextInt());
+	    
+	    TreeSet<Integer> ts = new TreeSet<>();
+	    ts.addAll(a);
+	 
+	    System.out.println(ts);
+	}
+}
