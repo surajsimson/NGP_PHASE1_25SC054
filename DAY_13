@@ -241,3 +241,157 @@ class Main
 	    System.out.println(ts);
 	}
 }
+24.VECTOR:
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Vector<Integer> v = new Vector<>();
+
+        v.add(10);
+        v.add(20);
+        v.add(30);
+        v.add(40);
+        System.out.println("Vector: " + v);
+
+        v.add(2, 25);
+        System.out.println("After add(index,value): " + v);
+
+        System.out.println("get(1): " + v.get(1));
+
+        v.set(1, 15);
+        System.out.println("After set(): " + v);
+
+        v.remove(2);
+        System.out.println("After remove(index): " + v);
+
+        v.remove(Integer.valueOf(40));
+        System.out.println("After remove(object): " + v);
+
+        System.out.println("Size: " + v.size());
+        System.out.println("Contains 20: " + v.contains(20));
+        System.out.println("Is Empty: " + v.isEmpty());
+        System.out.println("Index of 30: " + v.indexOf(30));
+
+        System.out.println("First Element: " + v.firstElement());
+        System.out.println("Last Element: " + v.lastElement());
+        System.out.println("Element at 1: " + v.elementAt(1));
+        System.out.println("Capacity: " + v.capacity());
+
+        v.addElement(50);
+        System.out.println("After addElement(): " + v);
+
+        v.removeElement(Integer.valueOf(30));
+        System.out.println("After removeElement(): " + v);
+
+        v.insertElementAt(60, 1);
+        System.out.println("After insertElementAt(): " + v);
+
+        v.setElementAt(70, 1);
+        System.out.println("After setElementAt(): " + v);
+
+        v.removeElementAt(1);
+        System.out.println("After removeElementAt(): " + v);
+
+        System.out.println("Last Index of 50: " + v.lastIndexOf(50));
+
+        v.trimToSize();
+        System.out.println("Capacity after trimToSize(): " + v.capacity());
+
+        v.clear();
+        System.out.println("After clear(): " + v);
+    }
+}
+
+25. 
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+
+        pq.add(30);
+        pq.add(10);
+        pq.add(40);
+        pq.add(20);
+
+        System.out.println("PriorityQueue: " + pq);
+
+        pq.offer(5);
+        System.out.println("After offer(): " + pq);
+
+        System.out.println("Peek: " + pq.peek());
+        System.out.println("Element: " + pq.element());
+
+        System.out.println("Poll: " + pq.poll());
+        System.out.println("After poll(): " + pq);
+
+        System.out.println("Remove: " + pq.remove());
+        System.out.println("After remove(): " + pq);
+
+        System.out.println("Contains 30: " + pq.contains(30));
+        System.out.println("Size: " + pq.size());
+        System.out.println("Is Empty: " + pq.isEmpty());
+
+        System.out.println("Comparator: " + pq.comparator());
+
+        System.out.println("Array: " + Arrays.toString(pq.toArray()));
+
+        pq.clear();
+        System.out.println("After clear(): " + pq);
+    }
+}
+
+26.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Deque<Integer> dq = new ArrayDeque<>();
+
+        dq.addFirst(20);
+        dq.addLast(30);
+        dq.addFirst(10);
+
+        System.out.println("Deque: " + dq);
+
+        dq.offerFirst(5);
+        dq.offerLast(40);
+        System.out.println("After offer(): " + dq);
+
+        System.out.println("Get First: " + dq.getFirst());
+        System.out.println("Get Last: " + dq.getLast());
+
+        System.out.println("Peek First: " + dq.peekFirst());
+        System.out.println("Peek Last: " + dq.peekLast());
+
+        System.out.println("Poll First: " + dq.pollFirst());
+        System.out.println("Poll Last: " + dq.pollLast());
+
+        System.out.println("After poll(): " + dq);
+
+        dq.push(100);
+        System.out.println("After push(): " + dq);
+
+        System.out.println("Pop: " + dq.pop());
+
+        dq.addLast(30);
+        dq.removeFirstOccurrence(30);
+        System.out.println("After removeFirstOccurrence(): " + dq);
+
+        dq.addLast(30);
+        dq.removeLastOccurrence(30);
+        System.out.println("After removeLastOccurrence(): " + dq);
+
+        System.out.println("Contains 20: " + dq.contains(20));
+        System.out.println("Size: " + dq.size());
+        System.out.println("Is Empty: " + dq.isEmpty());
+
+        dq.clear();
+        System.out.println("After clear(): " + dq);
+    }
+}
