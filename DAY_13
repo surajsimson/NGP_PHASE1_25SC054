@@ -305,7 +305,7 @@ public class Main {
     }
 }
 
-25. 
+25. priority queue
 import java.util.*;
 
 public class Main {
@@ -345,7 +345,7 @@ public class Main {
     }
 }
 
-26.
+26.dequeue
 import java.util.*;
 
 public class Main {
