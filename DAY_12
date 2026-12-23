@@ -12,7 +12,7 @@ public class Main
 		System.out.print(obj);
 	}
 }
-2.
+2.array list
 import java.util.*;
 public class Main
 {
@@ -26,7 +26,7 @@ public class Main
 		System.out.print(obj);
 	}
 }
-3.
+3.array list with data type
 import java.util.*;
 public class Main
 {
@@ -42,7 +42,7 @@ public class Main
 		System.out.print(obj);
 	}
 }
-4.
+4.get from user (array list)
 import java.util.*;
 public class Main
 {
@@ -61,7 +61,7 @@ public class Main
 		System.out.println(obj.get(3));
 	}
 }
-5.
+5.add
 import java.util.*;
 public class Main
 {
