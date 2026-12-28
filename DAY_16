@@ -368,3 +368,152 @@ class Main {
         m.display();
     }
 }
+9.
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next,prev;
+
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+        this.prev = null;
+    }
+}
+
+class Main {
+    Node head, tail;
+
+    void insert(int d) {
+        Node n = new Node(d);
+        if (head == null) {
+            head = n;
+            tail = n;
+        } else {
+            tail.next = n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+
+    void display() {
+        if (head == null) {
+            System.out.print("Linked List is empty");
+            return;
+        }
+        Node temp = tail;
+        while(tail.next!=null){
+            tail=tail.next;
+        }
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.prev;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main m = new Main();
+        while (d != -1) {
+            m.insert(d);
+            d = sc.nextInt();
+        }
+        m.display();
+    }
+}
+You are developing a simple task management application where tasks are represented by unique IDs. Users can add new tasks at the beginning of the task list for quick access. You need to write a program to handle the insertion of task IDs at the beginning of a linked list. After all insertions are completed, the final list of task IDs should be printed to confirm the additions.
+
+Write a program to insert new task IDs at the beginning of the linked list. After all insertions, print the entire linked list to show the updated list of task IDs.
+
+Input Format
+
+The first line contains an integer N, the number of task IDs to be initially added to the linked list.
+The second line contains N space-separated integers representing the task IDs.
+Constraints
+
+NA
+
+Output Format  
+
+After completing all insertions, print the current linked list with elements separated by a space.
+
+Sample Input 0
+
+5
+201 202 203 204 205
+Sample Output 0
+
+205 204 203 202 201
+Explanation 0
+
+Initially the linked list is empty. The first task ID 201 is inserted at the beginning, and the list becomes 201. The second task ID 202 is inserted at the beginning, and the list becomes 202 201. The third task ID 203 is inserted at the beginning, and the list becomes 203 202 201. The fourth task ID is inserted at the beginning, and the list becomes 204 203 202 201. The fifth task ID is inserted at the beginning, and the list becomes 205 204 203 202 201.
+
+Sample Input 1
+
+3
+10 20 30
+Sample Output 1
+
+30 20 10
+program
+import java.util.*;
+class Node
+{
+	int data;
+	Node next,prev;
+	Node(int d)
+	{
+		this.data=d;
+		this.next=null;
+		this.prev=null;
+	}
+}
+class Main
+{
+	Node head,tail;
+	void insert(int data) {
+		Node n = new Node(data);
+		if(head==null) {
+			head=n;
+			tail=n;
+		}
+		else
+		{
+			tail.next=n;
+			n.prev=tail;
+			tail=n;
+		}
+
+	}
+	void display() {
+		if(head==null) {
+			System.out.print("Linked list is empty");
+			return;
+		}
+		else {
+			Node tail=head;
+			while(tail.next!=null)
+			{
+			   
+			    tail=tail.next;
+			}
+			while (tail!=null){
+			    System.out.print(tail.data+" ");
+			    tail=tail.prev;
+			}
+		}
+	}
+	public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    Main m = new Main();
+    for (int i = 0; i < n; i++) {
+        int val = sc.nextInt();
+        m.insert(val);
+    }
+    m.display();
+}
+}
