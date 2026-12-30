@@ -1,0 +1,81 @@
+import java.util.*;
+class Stack{
+    int n;
+    int a[];
+    int top;
+    Stack(int size){
+        this.n=size;
+        a=new int[size];
+        this.top=-1;
+    }
+    void push(int d){
+        if(top==n-1){
+        System.out.println("Stack Overflow");
+        return;
+        }
+        a[++top]=d;
+        System.out.println(a[top]+" ");
+    }
+    void pop(){
+        if(top==-1){
+            System.out.println("Stack Underflow!");
+            return;
+        }
+        System.out.println(a[top]+" ");
+        top--;
+        
+    }
+    void peek(){
+        if(top==-1){
+            System.out.println("Stack Underflow!");
+            return;
+        }
+        System.out.println("Toppeset Element: "+a[top]+" ");
+    }
+    void display(){
+        if(top==-1){
+            System.out.println("Stack Underflow!");
+            return;
+        }
+        for(int i=top;i>=0;i--){
+            System.out.print(a[i]+" ");
+            System.out.println();
+        }
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Size of the array: ");
+		int size = sc.nextInt();
+		Stack s = new Stack(size);
+		while(true){
+		System.out.println("1. PUSH");
+		System.out.println("2. POP");
+		System.out.println("3. PEEK");
+		System.out.println("4. DISPLAY");
+		System.out.println("5. Exit");
+		System.out.print("Enter the Choice: ");
+		int n = sc.nextInt();
+		switch(n){
+		    case 1:
+		        System.out.print("Enter the element to be pushed: ");
+		        int d = sc.nextInt();
+		        s.push(d);
+		        break;
+		    case 2:
+		        s.pop(); break;
+		    case 3:
+		        s.peek(); break;
+		    case 4:
+		        s.display(); break;
+		    case 5:
+		        return;
+		    default:
+		        System.out.println("Invalid Chice");
+		        return;
+		    }
+		}
+	}
+}
